@@ -6,7 +6,7 @@ permalink: /assembly/
 
 <div class="toolkit-cta-card" style="margin-top: 40px;">
   <div class="cta-badge">
-    <i class="fa fa-calendar-check-o" aria-hidden="true"></i> Deadline: December 15, 2026
+    <i class="fa fa-calendar-check-o" aria-hidden="true"></i> Extended Deadline: December 21, 2026
   </div>
   <h3 class="cta-heading">Express your interest</h3>
   <p class="cta-intro">
@@ -81,21 +81,24 @@ Depending on your needs, available resources and the nature of your involvement,
 
 * Opportunities to contribute community perspectives and findings to CTAI's collective learning and synthesis processes, informing discussions connected to the UN Global Dialogue on AI Governance and the 2027 Geneva AI Summit.
 
-## **Indicative timeline**
+## **Updated Timeline**
+
+> **Update (Dec 15th):** The initial deadline for expressions of interest has been extended to December 21, 2026. We will share details by January 8th on next-steps for accessing support, and for how shortlisted assemblies can complete a full micro-grant application. Funding decisions will be confirmed by end of January 2027. 
 
 | Phase | Timing |
 | :---- | :---- |
-| Open Call for Expressions of Interest | **November 2026** |
-| Review of expressions of interest and partner matching | **December 2026** |
-| Toolkit localisation and training | **December 2026 – January 2027** |
-| Cohort 01 Community Assemblies on AI | **January – April 2027 (indicative)** |
+| Open Call for Expressions of Interest | **November - December 2026** |
+| Review of expressions of interest and partner matching | **December 2026 - January 2027** |
+| Toolkit released | **January 2027** |
+| Toolkit localisation and training | **January - February 2027** |
+| Cohort 01 Community Assemblies on AI | **late January – April 2027 (indicative)** |
 | Documentation, synthesis and Road to Geneva contributions | **Ahead of the 2027 Geneva AI Summit** |
 
-*Specific dates, available support and participation arrangements will be confirmed with selected organisers.*
+*Specific dates, available support and participation arrangements will be confirmed with shortlisted organisers.*
 
 <div class="toolkit-cta-card" style="margin-top: 40px;">
   <div class="cta-badge">
-    <i class="fa fa-calendar-check-o" aria-hidden="true"></i> Deadline: December 15, 2026
+    <i class="fa fa-calendar-check-o" aria-hidden="true"></i> Extended Deadline: December 21, 2026
   </div>
   <h3 class="cta-heading">Express your interest</h3>
   <p class="cta-intro">
