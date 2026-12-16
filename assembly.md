@@ -4,6 +4,8 @@ title: "Open Call: Run a Community Assembly on AI"
 permalink: /assembly/
 ---
 
+> NOTE: 12:00 GMT 16th Dec. Our form provider for expression of interest forms is currently offline due to an outage. Please check back again later if you see an error message when accessing the form. 
+
 <div class="toolkit-cta-card" style="margin-top: 40px;">
   <div class="cta-badge">
     <i class="fa fa-calendar-check-o" aria-hidden="true"></i> Extended Deadline: December 21, 2026
