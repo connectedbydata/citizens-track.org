@@ -938,6 +938,73 @@ header.short-header {
         }
     }
 
+    .speech-quote,
+    blockquote.speech-quote {
+        background: #ffffff;
+        border: 1px solid rgba($ct-fjord, 0.12);
+        border-left: 5px solid $ct-fjord;
+        border-radius: 0 14px 14px 0;
+        box-shadow: 0 6px 20px rgba(0, 68, 124, 0.05);
+        padding: 36px 40px 32px 44px;
+        margin: 28px 0 36px;
+        position: relative;
+        font-size: 16px;
+        font-style: normal;
+        line-height: 1.8;
+        color: $ct-ebony-clay;
+
+        @media (max-width: 767px) {
+            padding: 28px 20px 24px 24px;
+        }
+
+        &::before {
+            content: '\201C';
+            position: absolute;
+            top: 12px;
+            left: 16px;
+            font-family: Georgia, serif;
+            font-size: 64px;
+            line-height: 1;
+            color: rgba($ct-cerulean, 0.28);
+            pointer-events: none;
+            user-select: none;
+        }
+
+        p,
+        ul,
+        ol {
+            position: relative;
+            z-index: 1;
+            margin: 0 0 16px;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        strong {
+            color: $ct-fjord;
+        }
+
+        footer,
+        .speech-attribution {
+            position: relative;
+            z-index: 1;
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid rgba($ct-fjord, 0.1);
+            font-family: 'Parkinsans', Arial, sans-serif;
+            font-size: 13.5px;
+            font-weight: 600;
+            line-height: 1.5;
+            color: $ct-fjord;
+
+            &::before {
+                content: none;
+            }
+        }
+    }
+
     table {
         width: 100%;
         max-width: 100%;
