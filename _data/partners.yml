@@ -1,3 +1,7 @@
+- name: "Swiss Federal Department of Foreign Affairs"
+  url: "https://www.eda.admin.ch/"
+  logo: "img/logo/fdfa-logo.png"
+
 - name: "Global Citizens' Assembly"
   url: "https://globalassemblies.org/"
   logo: "img/logo/globalassembly.svg"
