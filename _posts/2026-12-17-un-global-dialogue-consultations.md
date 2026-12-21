@@ -10,6 +10,7 @@ excerpt: "Susan Oman presented on behalf of PAVE and the Citizens' Track on AI a
 Dr Susan Oman, Academic Lead for CTAI, was chosen to offer a contribution to the first open consultation for the 2027 UN Global Dialogue on AI Governance. This was held by the co-chairs. The 2027 UN Global Dialogue on AI Governance is co-chaired by Mutryce Agatha Williams (Permanent Representative of Saint Kitts and Nevis to the UN) and Jihoon Cha (Permanent Representative of the Republic of Korea to the UN)
 
 <!--more-->
+![First open consultation for the 2027 UN Global Dialogue on AI Governance](/assets/posts/ungd-dec26-consultations.jpeg)
 
 <blockquote class="speech-quote" markdown="1">
 
@@ -36,3 +37,5 @@ Building on the inaugural Summary's call for structured, multilingual, regionall
 A commitment from the co-chairs to listen to, platform and respond to citizens would prove their voices matter. 
 
 Thank you 
+
+</blockquote>

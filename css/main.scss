@@ -3310,5 +3310,340 @@ header.short-header {
     }
 }
 
+// ==========================================================================
+// People Grid & Profile Cards (e.g. About page)
+// ==========================================================================
+
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 22px;
+    margin: 24px 0 36px;
+
+    .person-card {
+        background: #ffffff;
+        border: 1px solid rgba($brand-dark, 0.08);
+        border-radius: 14px;
+        padding: 26px 20px 22px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+
+        &:hover {
+            transform: translateY(-4px);
+            border-color: rgba($brand-accent, 0.5);
+            box-shadow: 0 12px 24px rgba(36, 42, 56, 0.08);
+        }
+
+        .person-avatar {
+            width: 110px;
+            height: 110px;
+            margin-bottom: 16px;
+            flex-shrink: 0;
+            position: relative;
+
+            .person-photo {
+                width: 110px;
+                height: 110px;
+                border-radius: 50%;
+                object-fit: cover;
+                display: block;
+                margin: 0;
+                border: 3px solid rgba($brand-accent, 0.25);
+                background-color: #f4f3ec;
+            }
+
+            .person-initials {
+                width: 110px;
+                height: 110px;
+                border-radius: 50%;
+                border: 3px solid rgba($brand-accent, 0.25);
+                background: linear-gradient(135deg, $ct-fjord 0%, lighten($ct-fjord, 12%) 100%);
+                color: #ffffff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-family: 'Parkinsans', Arial, sans-serif;
+                font-weight: 700;
+                font-size: 28px;
+                letter-spacing: 1px;
+                user-select: none;
+            }
+        }
+
+        .person-info {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-grow: 1;
+
+            .person-name {
+                font-family: 'Parkinsans', Arial, sans-serif;
+                font-size: 17px;
+                font-weight: 700;
+                line-height: 1.3;
+                color: $brand-dark;
+                margin: 0 0 6px;
+
+                a {
+                    color: $brand-dark;
+                    text-decoration: none;
+                    transition: color 0.2s ease;
+
+                    &:hover,
+                    &:focus {
+                        color: $brand-accent-dark;
+                        text-decoration: underline;
+                    }
+                }
+
+                .person-link-icon {
+                    font-size: 13px;
+                    margin-left: 4px;
+                    color: rgba($ct-fjord, 0.65);
+                    vertical-align: middle;
+                }
+            }
+
+            .person-roles {
+                font-family: 'Parkinsans', Arial, sans-serif;
+                font-size: 13.5px;
+                font-weight: 600;
+                line-height: 1.4;
+                color: $ct-fjord;
+                margin-bottom: 6px;
+            }
+
+            .person-org {
+                font-size: 13px;
+                line-height: 1.45;
+                color: #5a6574;
+                margin-top: auto;
+
+                a {
+                    color: #5a6574;
+                    text-decoration: none;
+                    transition: color 0.2s ease;
+
+                    &:hover,
+                    &:focus {
+                        color: $ct-fjord;
+                        text-decoration: underline;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// ==========================================================================
+// Event Session Choices Grid (multi-timezone briefing pages)
+// ==========================================================================
+
+.session-choices-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 20px 0 36px;
+
+    @media (max-width: 767px) {
+        grid-template-columns: 1fr;
+    }
+
+    .session-choice-card {
+        background: #ffffff;
+        border: 1px solid rgba($ct-fjord, 0.14);
+        border-radius: 14px;
+        padding: 24px 22px;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 3px 12px rgba(0, 68, 124, 0.04);
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 26px rgba(0, 68, 124, 0.1);
+            border-color: rgba($ct-cerulean, 0.55);
+        }
+
+        &.is-current {
+            border: 2px solid $ct-fjord;
+            box-shadow: 0 8px 24px rgba(0, 68, 124, 0.09);
+
+            .session-badge {
+                background: $ct-fjord;
+                color: #ffffff;
+            }
+        }
+
+        .session-badge {
+            align-self: flex-start;
+            display: inline-block;
+            background: rgba($ct-fjord, 0.08);
+            color: $ct-fjord;
+            font-family: 'Parkinsans', Arial, sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        .session-card-title {
+            font-family: 'Parkinsans', Arial, sans-serif;
+            font-size: 19px;
+            font-weight: 700;
+            color: $ct-fjord;
+            margin: 0 0 12px;
+        }
+
+        .session-utc-bar {
+            background: #f8f7f2;
+            border: 1px solid rgba($ct-fjord, 0.08);
+            border-radius: 8px;
+            padding: 10px 12px;
+            margin-bottom: 14px;
+
+            .session-utc-time {
+                font-family: 'Parkinsans', Arial, sans-serif;
+                font-size: 13.5px;
+                font-weight: 700;
+                color: $ct-ebony-clay;
+                line-height: 1.4;
+
+                i {
+                    color: $ct-fjord;
+                    margin-right: 4px;
+                }
+            }
+
+            .session-clock-link {
+                display: inline-block;
+                margin-top: 4px;
+                font-size: 12.5px;
+                font-weight: 600;
+                color: $ct-fjord;
+                text-decoration: underline;
+
+                i {
+                    font-size: 11px;
+                    margin-left: 2px;
+                }
+
+                &:hover {
+                    color: darken($ct-cerulean, 20%);
+                }
+            }
+        }
+
+        .session-tz-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 16px;
+
+            li {
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 10px;
+                padding: 6px 0;
+                border-bottom: 1px solid rgba($ct-fjord, 0.07);
+                font-size: 13px;
+                line-height: 1.4;
+
+                &:last-child {
+                    border-bottom: none;
+                }
+
+                .tz-region {
+                    color: #4a5568;
+                }
+
+                .tz-time {
+                    font-family: 'Parkinsans', Arial, sans-serif;
+                    font-weight: 600;
+                    color: $ct-ebony-clay;
+                    white-space: nowrap;
+                    font-variant-numeric: tabular-nums;
+                }
+            }
+        }
+
+        .session-card-actions {
+            margin-top: auto;
+            padding-top: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .btn-session-register {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                width: 100%;
+                padding: 11px 16px;
+                border-radius: 8px;
+                background: $ct-fjord;
+                color: #ffffff !important;
+                border: 2px solid $ct-fjord;
+                font-family: 'Parkinsans', Arial, sans-serif;
+                font-size: 13.5px;
+                font-weight: 700;
+                text-decoration: none;
+                transition: all 0.2s ease;
+
+                &:hover,
+                &:focus {
+                    background: lighten($ct-fjord, 7%);
+                    border-color: lighten($ct-fjord, 7%);
+                    color: #ffffff !important;
+                    text-decoration: none;
+                }
+
+                &.btn-session-alt {
+                    background: transparent;
+                    color: $ct-fjord !important;
+                    border: 2px solid $ct-fjord;
+
+                    &:hover,
+                    &:focus {
+                        background: $ct-fjord;
+                        color: #ffffff !important;
+                    }
+                }
+            }
+
+            .session-page-link {
+                text-align: center;
+                font-family: 'Parkinsans', Arial, sans-serif;
+                font-size: 12.5px;
+                font-weight: 600;
+                color: $ct-fjord;
+                text-decoration: none;
+
+                i {
+                    margin-left: 3px;
+                    font-size: 11px;
+                }
+
+                &:hover,
+                &:focus {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+}
+
+
+
 
 

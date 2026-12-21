@@ -1,0 +1,118 @@
+# People directory for Citizens' Track on AI (draft populated from _data/team.yml)
+#
+# Schema:
+#   name:             Full name
+#   photo:            Relative path to profile image in img/people/
+#   organisation:     Affiliated organisation name
+#   organisation_url: URL for the organisation
+#   profile_url:      LinkedIn or organisational profile URL
+#   team:             Team tag slug for filtering in Liquid (e.g. `site.data.people | where: "team", "delivery-team"`)
+#                       Valid slugs: delivery-team, pave-case-book, regional-fellows, toolkit-cohort
+#   roles:            List of roles held on the project
+
+# ==========================================================================
+# DELIVERY TEAM
+# ==========================================================================
+
+- name: "Tim Davies"
+  photo: "img/people/tim-davies.jpg"
+  organisation: "Citizens' Track on AI"
+  organisation_url: "https://citizens-track.org/"
+  profile_url: "https://www.linkedin.com/in/timgdavies/"
+  team: "delivery-team"
+  roles:
+    - "Director"
+
+- name: "Susan Oman"
+  photo: "img/people/susan-oman.jpg"
+  organisation: "University of Sheffield Centre for Machine Intelligence"
+  organisation_url: "https://sheffield.ac.uk/machine-intelligence"
+  profile_url: "https://sheffield.ac.uk/spir/people/academic/susan-oman"
+  team: "delivery-team"
+  roles:
+    - "Academic Lead"
+
+- name: "Octavia Field-Reid"
+  photo: "img/people/octavia-field-reid.jpg"
+  organisation: "Ada Lovelace Institute"
+  organisation_url: "https://adalovelaceinstitute.org/"
+  profile_url: "https://www.adalovelaceinstitute.org/profile/octavia-field-reid/"
+  team: "delivery-team"
+  roles:
+    - "Policy Lead"
+
+- name: "Starting Jan 27"
+  photo: ""
+  organisation: "Iswe Foundation"
+  organisation_url: "https://iswe.org/"
+  profile_url: ""
+  team: "delivery-team"
+  roles:
+    - "Network and Partnerships Lead"
+
+- name: "Johnny Stormonth-Darling"
+  photo: "img/people/johnny-stormonth-darling.jpg"
+  organisation: "Iswe Foundation"
+  organisation_url: "https://iswe.org/"
+  profile_url: "https://www.linkedin.com/in/johnnysd/"
+  team: "delivery-team"
+  roles:
+    - "Senior Advisor"
+
+- name: "Sofia Castillo"
+  photo: "img/people/sofia-castillo.jpg"
+  organisation: "Iswe Foundation"
+  organisation_url: "https://iswe.org/"
+  profile_url: "https://www.linkedin.com/in/sofiacastilloch/"
+  team: "delivery-team"
+  roles:
+    - "Senior Advisor"
+
+- name: "Emily Macaulay"
+  photo: "img/people/emily-macaulay.jpg"
+  organisation: "Citizens' Track on AI"
+  organisation_url: "https://www.citizens-track.org"
+  profile_url: "https://uk.linkedin.com/in/emilyjmacaulay"
+  team: "delivery-team"
+  roles:
+    - "Head of Operations"
+
+
+# ==========================================================================
+# PAVE CASE BOOK
+# ==========================================================================
+
+- name: "Irthe de Jong"
+  photo: "placeholder"
+  organisation: ""
+  organisation_url: ""
+  profile_url: ""
+  team: "pave"
+  roles:
+    - "Researcher"
+
+# ==========================================================================
+# REGIONAL FELLOWS
+# ==========================================================================
+
+# - name: ""
+#   photo: "img/people/"
+#   organisation: ""
+#   organisation_url: ""
+#   profile_url: ""
+#   team: "regional-fellows"
+#   roles:
+#     - ""
+
+# ==========================================================================
+# TOOLKIT COHORT
+# ==========================================================================
+
+# - name: ""
+#   photo: "img/people/"
+#   organisation: ""
+#   organisation_url: ""
+#   profile_url: ""
+#   team: "toolkit-cohort"
+#   roles:
+#     - ""

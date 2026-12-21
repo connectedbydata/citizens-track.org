@@ -1,0 +1,78 @@
+{% assign people_list = site.data.people %}
+{% if include.team and include.team != "" %}
+  {% assign people_list = people_list | where: "team", include.team %}
+{% endif %}
+
+{% if people_list.size > 0 %}
+<div class="people-grid"{% if include.team and include.team != "" %} data-team="{{ include.team }}"{% endif %}>
+  {% for person in people_list %}
+    {% assign name_parts = person.name | split: " " %}
+    {% assign first_initial = name_parts.first | slice: 0, 1 %}
+    {% if name_parts.size > 1 %}
+      {% assign last_initial = name_parts.last | slice: 0, 1 %}
+      {% assign initials = first_initial | append: last_initial | upcase %}
+    {% else %}
+      {% assign initials = first_initial | upcase %}
+    {% endif %}
+
+    {% assign has_photo = false %}
+    {% if person.photo and person.photo != "" and person.photo != "placeholder" %}
+      {% assign has_photo = true %}
+    {% endif %}
+
+    {% assign has_profile = false %}
+    {% if person.profile_url and person.profile_url != "" and person.profile_url != "#" %}
+      {% assign has_profile = true %}
+    {% endif %}
+
+    {% assign has_org = false %}
+    {% if person.organisation and person.organisation != "" %}
+      {% assign has_org = true %}
+    {% endif %}
+
+    {% assign has_org_url = false %}
+    {% if person.organisation_url and person.organisation_url != "" and person.organisation_url != "#" %}
+      {% assign has_org_url = true %}
+    {% endif %}
+
+    <div class="person-card">
+      <div class="person-avatar">
+        {% if has_photo %}
+          <img src="{{ person.photo | relative_url }}" alt="{{ person.name }}" class="person-photo" width="110" height="110" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="person-initials" aria-hidden="true" style="display: none;">{{ initials }}</div>
+        {% else %}
+          <div class="person-initials" aria-hidden="true">{{ initials }}</div>
+        {% endif %}
+      </div>
+      <div class="person-info">
+        <h3 class="person-name">
+          {% if has_profile %}
+            <a href="{{ person.profile_url }}" target="_blank" rel="noopener" title="{{ person.name }} profile (opens in new tab)">
+              {{ person.name }}
+              {% if person.profile_url contains "linkedin.com" %}
+                <i class="fa fa-linkedin-square person-link-icon" aria-hidden="true"></i>
+              {% else %}
+                <i class="fa fa-external-link person-link-icon" aria-hidden="true"></i>
+              {% endif %}
+            </a>
+          {% else %}
+            {{ person.name }}
+          {% endif %}
+        </h3>
+        {% if person.roles and person.roles.size > 0 %}
+          <div class="person-roles">{{ person.roles | join: " · " }}</div>
+        {% endif %}
+        {% if has_org %}
+          <div class="person-org">
+            {% if has_org_url %}
+              <a href="{{ person.organisation_url }}" target="_blank" rel="noopener">{{ person.organisation }}</a>
+            {% else %}
+              {{ person.organisation }}
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
+{% endif %}
