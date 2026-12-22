@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Citizens' Track Update - 22nd December - Community Assemblies; Funding; Summits"
+title: "Citizens' Track on AI Update - 22nd December - Community Assemblies; Funding; Summits"
 date: 2026-12-22 09:00:00 +0000
 author: "Tim Davies"
 author_url: "https://connectedbydata.org/people/tim-davies"
