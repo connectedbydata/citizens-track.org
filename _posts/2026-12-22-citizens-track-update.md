@@ -7,8 +7,6 @@ author_url: "https://connectedbydata.org/people/tim-davies"
 excerpt: "Over 270 expressions of interest for community assemblies on AI across 70+ countries; new core funding and micro-grants for 2027; highlights from IGF Nairobi; preparations for the UN Global Dialogue and Geneva AI Summit; and a look back at 2026."
 ---
 
-Welcome to new newsletter subscribers, and thank you to everyone who has been following the Citizens’ Track on AI in 2026. We’re on a new newsletter platform, so please make sure these messages are set to bypass any spam filters, and reach your inbox directly. 
-
 Read on for updates on community assemblies, new funding for CTAI, some of our plans for the year ahead, and a look back at where we’ve come in 2026.
 
 ## Community assembly update
