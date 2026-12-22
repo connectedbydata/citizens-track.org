@@ -5,35 +5,6 @@ permalink: /assembly/
 ---
 
 
-<div class="toolkit-cta-card" style="margin-top: 40px;">
-  <div class="cta-badge">
-    <i class="fa fa-calendar-check-o" aria-hidden="true"></i> Extended Deadline: December 21, 2026
-  </div>
-  <h3 class="cta-heading">Express your interest</h3>
-  <p class="cta-intro">
-    Whether you already have a community in mind, are looking for support to organise your first assembly, or want to share an existing initiative, <strong>we would love to hear from you</strong>. Complete our short Expression of Interest form to tell us about your organisation or initiative, where you work, and how you would like to get involved.
-  </p>
-  <div class="cta-highlights">
-    <div class="cta-highlight-item">
-      <i class="fa fa-clock-o" aria-hidden="true"></i>
-      <div><strong>Estimated time:</strong> 5–10 minutes</div>
-    </div>
-    <div class="cta-highlight-item">
-      <i class="fa fa-envelope-o" aria-hidden="true"></i>
-      <div><strong>Questions?</strong> <a href="mailto:contact@citizens-track.org" style="color: #40a9ff; text-decoration: underline;">contact@citizens-track.org</a></div>
-    </div>
-    <div class="cta-highlight-item">
-      <i class="fa fa-users" aria-hidden="true"></i>
-      <div><strong>Cohort 01:</strong> Assemblies running Jan – Apr 2027</div>
-    </div>
-  </div>
-  <div class="cta-action-area">
-    <a href="https://app.nocodb.com/nc/form/4bedca6e-32ac-4ed3-9b73-a5ddf97cc3d5?nc-theme=light" target="_blank" rel="noopener" class="btn-apply">
-      Expression of Interest Form <i class="fa fa-arrow-right" aria-hidden="true"></i>
-    </a>
-  </div>
-</div>
-
 ### Citizens’ Track on AI
 
 ---
@@ -76,7 +47,7 @@ Depending on your needs, available resources and the nature of your involvement,
 
 **Potential financial support**
 
-* Limited **1000 USD micro-grants** may be available for selected Community Assemblies, subject to funding and eligibility. Financial support is not guaranteed, and organisations are welcome to participate using their own resources.
+* Limited **1000 USD micro-grants** may be available for shortlisted Community Assemblies who completed a first expression of interest prior to 21st December 2026. Future funding rounds may open in 2027. Financial support is not guaranteed, and organisations are welcome to participate using their own resources.
 
 **Pathways to global dialogue**
 
@@ -84,12 +55,13 @@ Depending on your needs, available resources and the nature of your involvement,
 
 ## **Updated Timeline**
 
-> **Update (Dec 15th):** The initial deadline for expressions of interest has been extended to December 21, 2026. We will share details by January 8th on next-steps for accessing support, and for how shortlisted assemblies can complete a full micro-grant application. Funding decisions will be confirmed by end of January 2027. 
+> **Update (Dec 15th):** The initial deadline for expressions of interest was been extended to December 21, 2026. 
 
 | Phase | Timing |
 | :---- | :---- |
-| Open Call for Expressions of Interest | **November - December 2026** |
+| First Open Call for Expressions of Interest | **November - December 21st 2026** |
 | Review of expressions of interest and partner matching | **December 2026 - January 2027** |
+| Briefing call | **[12 January 2027](/events/community-assembly-briefing/)** |
 | Toolkit released | **January 2027** |
 | Toolkit localisation and training | **January - February 2027** |
 | Cohort 01 Community Assemblies on AI | **late January – April 2027 (indicative)** |
@@ -98,9 +70,7 @@ Depending on your needs, available resources and the nature of your involvement,
 *Specific dates, available support and participation arrangements will be confirmed with shortlisted organisers.*
 
 <div class="toolkit-cta-card" style="margin-top: 40px;">
-  <div class="cta-badge">
-    <i class="fa fa-calendar-check-o" aria-hidden="true"></i> Extended Deadline: December 21, 2026
-  </div>
+
   <h3 class="cta-heading">Express your interest</h3>
   <p class="cta-intro">
     Whether you already have a community in mind, are looking for support to organise your first assembly, or want to share an existing initiative, <strong>we would love to hear from you</strong>. Complete our short Expression of Interest form to tell us about your organisation or initiative, where you work, and how you would like to get involved.
